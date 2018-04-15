@@ -1,10 +1,8 @@
 [in edit]
-1. JAVA<br/>
+1. JAVA EE<br/>
 
-1.1 Spring<br/>
-1.2 Hiberane<br/>
-1.3 Eclipse plug-in<br/>
-1.4 IDEA plug-in<br/>
+1.1. Servlet API
+
 
 2. ANDROID
 
